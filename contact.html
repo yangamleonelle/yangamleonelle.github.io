@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact - Yangam Leonelle</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .liens { display: flex; flex-direction: column; gap: 16px; width: 100%; max-width: 320px; }
+    .liens .bouton { display: block; margin: 0; padding: 16px; text-align: center; }
+  </style>
 </head>
 <body>
   <header><nav>
@@ -16,12 +20,11 @@
   <main class="hero">
     <h1>Contact</h1>
     <p>Pour me contacter ou suivre mon parcours :</p>
-    <a class="bouton" href="mailto:yangamleonelle315@gmail.com">M’envoyer un e-mail</a>
-    <a class="bouton" href="https://www.linkedin.com/in/yangam-leonelle-751088340">Mon LinkedIn</a>
-    <a class="bouton" href="https://github.com/yangamleonelle">Mon GitHub</a>
-    <a class="bouton" href="https://t.me/reseauxsystemestech">M’écrire sur Telegram</a>
-    <h2>Mon QR code Telegram</h2>
-    <img src="telegram.jpg" alt="QR code Telegram de Yangam Leonelle" style="width: 220px; max-width: 100%; border-radius: 12px;">
+    <div class="liens">
+      <a class="bouton" href="https://www.linkedin.com/in/yangam-leonelle-751088340">LinkedIn</a>
+      <a class="bouton" href="https://github.com/yangamleonelle">GitHub</a>
+      <a class="bouton" href="https://t.me/reseauxsystemestech">Telegram</a>
+    </div>
   </main>
   <footer><p>&copy; 2026 Yangam Leonelle</p></footer>
 </body>
