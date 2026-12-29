@@ -5,23 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projets - Yangam Leonelle</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .projets { flex: 1; width: 100%; max-width: 650px; margin: 0 auto; padding: 20px; }
+    .projets h1 { text-align: center; }
+    .carte { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; margin-top: 16px; line-height: 1.6; }
+    .carte h2 { margin-top: 0; }
+    .carte .bouton { display: inline-block; margin-top: 16px; }
+  </style>
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="index.html">Accueil</a>
-      <a href="projets.html">Projets</a>
-      <a href="apropos.html">À propos</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </header>
-  <main class="hero">
+  <header><nav>
+    <a href="index.html">Accueil</a>
+    <a href="projets.html">Projets</a>
+    <a href="apropos.html">À propos</a>
+    <a href="contact.html">Contact</a>
+  </nav></header>
+  <main class="projets">
     <h1>Mes projets</h1>
-    <h2>Authentification biométrique pour les environnements éducatifs</h2>
-    <p>Projet de soutenance : un système de reconnaissance faciale basé sur l’intelligence artificielle. Un tableau de bord permet de consulter l’historique des accès et des refus, et d’ajouter ou de supprimer des utilisateurs.</p>
+    <article class="carte">
+      <h2>Authentification biométrique pour les environnements éducatifs</h2>
+      <p>Contrôle d’accès scolaire par reconnaissance faciale, avec tableau de bord, historique des accès et gestion des utilisateurs.</p>
+    </article>
+    <article class="carte">
+      <h2>Aide à la maintenance industrielle</h2>
+      <p>Application qui propose la cause et la solution d’une panne selon la machine et le symptôme.</p>
+      <a class="bouton" href="https://yangamleonelle-maintenance-industrielle-app-mckdku.streamlit.app/">Ouvrir l’application</a>
+    </article>
   </main>
-  <footer>
-    <p>&copy; 2026 Yangam Leonelle</p>
-  </footer>
+  <footer><p>&copy; 2026 Yangam Leonelle</p></footer>
 </body>
 </html>
